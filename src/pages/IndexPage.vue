@@ -31,9 +31,15 @@ function onReset () {
 <template>
   <q-page class="q-pa-md">
     <q-form @submit="onSubmit" @reset="onReset" class="q-gutter-md" style="max-width: 600px">
+<<<<<<< HEAD
       <q-input filled v-model="name" label="Your name พีรทัต หงษ์ทอง*" hint="Name and surname" />
       <q-input filled type="number" v-model="age" label="Your age 18*" />
       <q-toggle v-model="accept" label="I accept the license and terms" />
+=======
+      <q-input filled v-model="name" label="Your name *" hint="Name and surname" />
+      <q-input filled type="number" v-model="age" label="Your age *" />
+      <q-toggle v-model="accept" label="I accept the license and terms (我接受许可和条款语言)" />
+>>>>>>> Chinese-language
       <div>
         <q-btn label="SUBMIT" type="submit" color="primary" />
         <q-btn label="RESET" type="reset" color="primary" flat class="q-ml-sm" />
